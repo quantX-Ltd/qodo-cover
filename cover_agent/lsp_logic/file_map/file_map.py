@@ -6,7 +6,7 @@ from grep_ast.parsers import PARSERS, filename_to_lang
 
 # from pygments.lexers import guess_lexer_for_filename
 # from pygments.token import Token
-from tree_sitter_languages import get_language, get_parser
+from tree_sitter_language_pack import get_language, get_parser
 
 from cover_agent.lsp_logic.file_map.queries.get_queries import get_queries_scheme
 
